@@ -2,6 +2,8 @@
 
 Authenticated RCE in Shinobi on Linux.
 
+![Demo](demo.gif)
+
 ## ▶️ Usage
 
 Be sure to start a Ncat listener on your attacker machine prior to running the script:
