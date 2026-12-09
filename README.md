@@ -1,6 +1,8 @@
 # Shinobreach 🥷💀
 
-Authenticated RCE in Shinobi on Linux.
+Authenticated RCE in Shinobi on Linux. 
+
+Verions <= [Days Before the Bonding+](https://gitlab.com/Shinobi-Systems/Shinobi/-/commit/e18f83357772f51db7add917689a64db268eff1b) are vulnerable.
 
 ![Demo](demo.gif)
 
