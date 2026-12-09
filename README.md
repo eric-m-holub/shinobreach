@@ -25,3 +25,7 @@ Included 'requirements.txt'
 ```
 pip3 install -r requirements.txt
 ```
+
+## 🗒️Blog Post
+
+Click [here](https://www.ericholub.com/blog/shinobi-rce/) to read more about these vulnerabilities.
